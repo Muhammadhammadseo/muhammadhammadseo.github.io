@@ -16,3 +16,9 @@ footer{background:#052e16;color:#dcfce7;padding:44px 0 90px}.footer-grid{display
 .qr:hover{text-decoration:none;transform:translateY(-3px)}
 .qr{transition:transform .15s}.qr img{background:#fff;padding:8px;border-radius:14px}
 .qrs a:nth-child(1){border-color:#25d366}.qrs a:nth-child(2){border-color:#1877f2}.qrs a:nth-child(3){border-color:#d62976}
+/* Responsive UI/UX polish */
+img{max-width:100%;height:auto}
+@media(max-width:900px){.menu{display:flex;overflow-x:auto;white-space:nowrap;max-width:62vw;padding-bottom:4px}.menu::-webkit-scrollbar{display:none}.nav{gap:10px}.logo{font-size:20px}section{padding:42px 0}.hero{padding:44px 0 40px}h1{font-size:38px}}
+@media(min-width:901px) and (max-width:1180px){.container{width:94%}.grid{grid-template-columns:repeat(2,1fr)}.packs{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1400px){.container{width:min(1240px,92%)}}
+@media(max-width:540px){.actions .btn{width:100%;text-align:center}.socials a{flex:1;justify-content:center}.float-wa{left:14px;right:14px;text-align:center}.pack .btn{font-size:15px}}
