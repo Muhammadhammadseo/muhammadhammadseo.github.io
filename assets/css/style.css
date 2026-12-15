@@ -22,3 +22,7 @@ img{max-width:100%;height:auto}
 @media(min-width:901px) and (max-width:1180px){.container{width:94%}.grid{grid-template-columns:repeat(2,1fr)}.packs{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1400px){.container{width:min(1240px,92%)}}
 @media(max-width:540px){.actions .btn{width:100%;text-align:center}.socials a{flex:1;justify-content:center}.float-wa{left:14px;right:14px;text-align:center}.pack .btn{font-size:15px}}
+.socials a{padding:7px 12px;font-size:13px;border-radius:999px;box-shadow:none}
+.socials svg{width:14px;height:14px}
+@media(max-width:540px){.socials a{flex:none}}
+.hero img{width:min(330px,100%)}
