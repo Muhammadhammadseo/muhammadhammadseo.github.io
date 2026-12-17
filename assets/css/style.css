@@ -33,3 +33,7 @@ img{max-width:100%;height:auto}
 .socials a{padding:6px 13px;font-size:13px;font-weight:800}
 .hero img{width:min(310px,100%);aspect-ratio:3/3.8;object-position:center center}
 .hero img{width:min(330px,100%);height:auto;aspect-ratio:auto;object-fit:contain;object-position:center center;background:#16a34a}
+
+.seo-form{display:grid;gap:14px;max-width:640px;margin:18px 0}.seo-form label{display:grid;gap:6px;font-weight:700}.seo-form input,.seo-form select,.seo-form textarea{padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;width:100%}
+.seo-table{width:100%;border-collapse:collapse;margin:18px 0;background:#fff}.seo-table th,.seo-table td{border:1px solid #dbe7dd;padding:10px;text-align:left;vertical-align:top}.seo-table th{background:#065f46;color:#fff}
+@media(max-width:640px){.seo-table{font-size:13px}.seo-table th,.seo-table td{padding:7px}}
