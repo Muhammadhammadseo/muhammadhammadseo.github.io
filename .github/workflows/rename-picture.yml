@@ -1,0 +1,20 @@
+name: Rename optimized picture
+on:
+  push:
+    branches: [speed-optimized-picture]
+    paths: [".github/workflows/rename-picture.yml"]
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: speed-optimized-picture
+      - run: |
+          git mv assets/img/hammad-final-optimized.webp assets/img/hammad-final.webp
+          git config user.name "Muhammad Hammad"
+          git config user.email "Muhammadhammadseo@users.noreply.github.com"
+          git commit -m "Rename optimized picture to hammad-final.webp"
+          git push origin HEAD:speed-optimized-picture
