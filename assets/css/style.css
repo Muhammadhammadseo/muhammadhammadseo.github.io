@@ -48,3 +48,7 @@ img{max-width:100%;height:auto}
 .card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(20,83,45,.15)}
 .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
 @media(max-width:640px){h1{font-size:32px;line-height:1.15}h2{font-size:26px}.container{padding-left:16px;padding-right:16px}}
+.hero{background:linear-gradient(135deg,#052e16,#14532d 55%,#166534)}
+section:nth-child(even){background:#f0fdf4}
+.card{border-radius:20px}
+h2{letter-spacing:-.02em}
