@@ -52,3 +52,6 @@ img{max-width:100%;height:auto}
 section:nth-child(even){background:#f0fdf4}
 .card{border-radius:20px}
 h2{letter-spacing:-.02em}
+.btn,.wa,.fb,.ig,.em{border-radius:999px!important;box-shadow:0 8px 20px rgba(22,101,52,.25)}
+.card:hover{transform:translateY(-4px);transition:.25s}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem)}
